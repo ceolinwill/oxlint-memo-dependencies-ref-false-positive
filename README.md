@@ -2,7 +2,7 @@
 
 Since oxlint 1.97.0, `react/memo-dependencies` reports a ref from `useRef` as a missing `useMemo` dependency when the `useMemo` callback holds a local that a nested function captures and that is hoisted or reassigned (a context variable), and the callback also captures a reactive value such as a prop. The message calls the ref a value that "may change over time", which a `useRef` result never does. oxlint 1.96.0 and `eslint-plugin-react-hooks` 7.1.1 report nothing on the same files.
 
-Issue: _link added after filing_
+Issue: https://github.com/oxc-project/oxc/issues/31223
 
 ## Reproduction
 
