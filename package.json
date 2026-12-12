@@ -1,0 +1,21 @@
+{
+  "name": "oxlint-memo-dependencies-ref-false-positive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "node node_modules/oxlint/bin/oxlint -f default src",
+    "lint:1.96": "node node_modules/oxlint-1.96.0/bin/oxlint -f default src",
+    "lint:react": "eslint src",
+    "lint:controls": "node node_modules/oxlint/bin/oxlint -f default control; eslint control"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "oxlint": "1.97.0",
+    "oxlint-1.96.0": "npm:oxlint@1.96.0",
+    "react": "19.3.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0"
+  }
+}
